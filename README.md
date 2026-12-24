@@ -1,6 +1,6 @@
 # Hi, I'm Pablo 👋
 
-I'm a **Data Analyst** with a background in biotechnology and a Master's in Bioinformatics (KU Leuven). I turn messy, large datasets into clear, reproducible analyses and reports.
+I'm a **Data Analyst** with a background in biotechnology and bioinformatics. I turn messy, large datasets into clear, reproducible analyses and reports.
 
 ## What I do
 - Build ETL pipelines and automated workflows with **Python, Bash and R**
