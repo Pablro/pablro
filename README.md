@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Pablo 👋
 
-<!--
-**Pablro/pablro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Data Analyst** with a background in biotechnology and a Master's in Bioinformatics (KU Leuven). I turn messy, large datasets into clear, reproducible analyses and reports.
 
-Here are some ideas to get you started:
+## What I do
+- Build ETL pipelines and automated workflows with **Python, Bash and R**
+- Run analyses and queries with **SQL** and **Pandas**, and build dashboards in **Power BI**
+- Work on remote servers (like virtual machines) and **High Performance Computing clusters**
+- Apply statistics: For example: PCA, factor analysis, clustering, A/B testing, etc.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- **Pangenomic analysis** (R, Python, Bash): data acquisition pipeline and code refactoring
+- **RappiPlus business analysis** (Python, SQL, Power BI): ETL data processing, QA data analysis, profitability analysis, funnel analysis, cohorts analysis and A/B testing.
+
+## Tech stack
+Python · SQL · R · Bash · Power BI · Pandas · NumPy · Matplotlib · Seaborn · Jupyter · Quarto · Conda · Slurm · Automation
+
+## Let's connect
+📫 LinkedIn: www.linkedin.com/in/pablo-r-1114a1220
+🌐 Portfolio: https://pablo-rojas-data-analysis-portafolio.netlify.app
