@@ -3,8 +3,8 @@
 I'm a **Data Analyst** with a background in biotechnology and bioinformatics. I turn messy, large datasets into clear, reproducible analyses and reports.
 
 ## What I do
-- Build ETL pipelines and automated workflows with **Python, Bash and R**
-- Run analyses and queries with **SQL** and **Pandas**, and build dashboards in **Power BI**
+- Build ETL pipelines, automated workflows, run analysis with languages and tools like **Python, Bash and R**
+- Build dashboards in **Power BI** 
 - Work on remote servers (like virtual machines) and **High Performance Computing clusters**
 - Apply statistics: For example: PCA, factor analysis, clustering, A/B testing, etc.
 
